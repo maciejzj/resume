@@ -20,13 +20,16 @@
 %% Configuration
 
 % Make lists more compact and take less space
-\setlist[itemize,enumerate]{itemsep=1.5pt,parsep=1.5pt}
+\setlist[itemize,enumerate]{itemsep=2pt,parsep=2pt}
 
 % Section headers with less space
-\titlespacing*{\section} {0pt}{12pt}{1pt}
+\titlespacing*{\section} {0pt}{13pt}{2pt}
 
 % URL style follows text style (no extra decorations)
 \urlstyle{same}
+
+% Keep product names unbroken
+\hyphenation{Kubernetes}
 
 % Fancy section headers with rulers
 \pagestyle{fancy}
@@ -43,7 +46,7 @@
 \begin{minipage}{0.5\textwidth}\raggedleft
 	{\Large \textbf{Maciej Ziaja}} \\
 	%Born 22.05.1997 \\
-	Gliwicka 19 $\circ$ 44--160 Rudno \\
+	Gliwicka 19 $\circ$ 44-160 Rudno \\
 	+48 729 920 048 $\circ$ maciejzj@icloud.com \\
 	maciejzj.xyz $\circ$ github.com/maciejzj
 \end{minipage}
@@ -59,54 +62,55 @@
 deep neural networks for image processing using Python, with deployment to cloud
 environments and embedded Linux devices in C++.
 \begin{itemize}
-	\item Involved in creation of several deep learning image processing models
-		for segmentation (roads, buildings, clouds, etc.), regression (arctic
-		ice cover properties), and super-resolution (single-image, multi-image,
-		pansharpening) in satellite imagery. Responsible for data management,
-		preprocessing, training pipelines, model architecture (CNN,
-		Transformers, GANs), and optimization.
-	\item Designed neural networks deployment and benchmarking processes for
-		AI-capable satellite mission Intuition-1. Enabled on-board neural
-		network inference hardware acceleration utilizing \textit{Xilinx's Vitis
-		AI} framework in Python and C++. The satellite platform equipped with
-		the deep learning models currently operates in-orbit.
+	\item Involved in the creation of several deep learning image processing models
+		for segmentation, regression, change detection, and super-resolution
+		(single-image, multi-image, pansharpening) in satellite imagery
+		(hyperspectral, multispectral, SAR). Responsible for data management,
+		preprocessing, training pipelines, and model architecture (CNNs,
+		Transformers, GANs, diffusion models).
+	\item Designed neural network deployment and benchmarking processes for
+		the AI-capable satellite mission Intuition-1. Enabled on-board neural
+		network inference hardware acceleration utilizing Xilinx's Vitis
+		AI framework in Python and C++. The satellite platform equipped with
+		the deep learning models currently operates in orbit.
 	\item Maintained in-house data processing and experimentation MLOps systems
-		based on DVC, MLflow, Docker, and Jenkins. Deployed selected deep
-		learning models in cloud using Kubernetes and Kubeflow.
+		based on MLflow, DVC, and Kubernetes. Deployed selected models to the cloud
+		using Kubernetes and Kubeflow.
 	\item Involved in preparations and presentations at various industry and
-		scientific events. Published R\&D research results in several venues
-		redacted by Nature, Springer, and IEEE.
+		scientific events. Published R\&D results in venues by Nature, Springer, and IEEE.
 \end{itemize}
 \marginnote{\small \textit{July--October 2019}}
-\textsc{Display Link}, Katowice \\
-\textbf{Intern Development Engineer} -- Embedded C++ programming in real time
+\textsc{DisplayLink}, Katowice \\
+\textbf{Intern Development Engineer} -- Embedded C++ programming in a real-time
 environment for video processing devices.
 
 % Skills and tech stack
 \section*{Skills}
 
-\hrule \medskip
+\hrule \medskip \vspace{3pt}
 
 {
-% Make sure that itemize inside description behaves correctly
-\setlist[itemize]{topsep=0pt,before=\leavevmode\vspace{-1.5em}}
 \setlist[description]{style=nextline}
+% Bulleted group laid out like the experience section
+\noindent\textbf{Python programming for machine learning, application development, and scripting}
+\begin{itemize}
+	\item Machine and deep learning (\textit{Scikit-learn}, \textit{TensorFlow}, \textit{PyTorch}, \textit{PyTorch Lightning}),
+	\item Data and image processing (\textit{NumPy}, \textit{Pandas}, SQL \& NoSQL, \textit{Scikit-image}, \textit{OpenCV}),
+	\item Experiment and data management (\textit{MLflow}, \textit{Kubeflow}, \textit{Airflow}, \textit{DVC}),
+	\item Code quality (\textit{pytest}, \textit{flake8}, \textit{mypy}).
+\end{itemize}
 \begin{description}
-	\item[Python programming for machine learning, application development and scripting]
-		\begin{itemize}
-			\item Deep learning with \textit{Tensorflow}, \textit{PyTorch} and \textit{PyTorch Lightning},
-			\item Machine learning with \textit{Scikit-learn},
-			\item Data manipulation with \textit{NumPy} and \textit{Pandas} from SQL \& NoSQL sources,
-			\item Computer vision with \textit{Scikit-image} and \textit{OpenCV},
-			\item Experiment and data management with \textit{MLflow}, \textit{Kubeflow}, and \textit{DVC},
-			\item Pipelines orchestration with \textit{Airflow},
-			\item Code quality with \textit{pytest}, \textit{flake8}, and \textit{mypy}.
-		\end{itemize}
-	\item[C++ programming in modern standards]
+	\item[Research and development]
+		Design and execution of deep learning experiments,
+		agentic AI systems for software development and research assistance,
+		local AI model deployment with \textit{llama.cpp} and \textit{Hugging Face}.
+	\item[Embedded systems and C/C++ programming]
+		Embedded Linux, RTOS, and high-performance software in modern C and C++ standards,
+		integration of electronic sensors and actuator systems over communication buses,
 		\textit{STL} familiarity,
 		\textit{CMake} build tool,
 		unit testing with \textit{Google Test} and \textit{Google Mock},
-		\textit{Clang} toolchain familiarity (\textit{clang-tidy, clang-format, lldb}), programming for embedded Linux systems.
+		\textit{Clang} toolchain familiarity.
 	% \item[Embedded programming and C programming in Linux environment]
 	% 	\textit{STM32} microcontrollers,
 	% 	\textit{FreeRTOS} real time operating system,
@@ -114,19 +118,22 @@ environment for video processing devices.
 	\item[Developer tools]
 			\textit{Git} version control system,
 			\textit{Docker} containerization and \textit{Kubernetes} orchestration,
-			familiarity with \textit{GitHub Actions, GitLab CI/CD} automation tools,
+			familiarity with \textit{GitHub Actions} and \textit{GitLab CI/CD} automation tools,
 			familiarity with \textit{AWS} cloud computing services,
-			\textit{architecture-as-code} with \textit{Terraform} and \textit{Ansible}, 
-			typesetting in \textit{Latex},
+			infrastructure-as-code with \textit{Terraform} and \textit{Ansible}, 
+			typesetting in \LaTeX{},
+			\textit{Linux} administration and development,
+			shell scripting (\textit{bash}),
+			text processing with \textit{awk} and \textit{sed},
 			ability to work in \textit{Scrum}.
-	\item[Linux operating system]
-		Administration and development,
-		shell scripting (\textit{bash}),
-		text processing with \textit{awk} and \textit{sed}.
-	%\item[Hardware design and multimedia processing]
-	%	\textit{Autodesk Fusion360 and Eagle},
-	%	\textit{Affinity} suite for image editing,
-	%	\textit{DaVinci Resolve} and \textit{Final Cut Pro X} for video editing.
+	\item[Hardware design and prototyping]
+		PCB design in \textit{KiCad},
+		3D modeling in \textit{Autodesk Fusion 360},
+		3D printing and electronics laboratory proficiency for rapid prototyping of
+		sensor and robotic systems.
+	\item[Multimedia processing]
+		\textit{Affinity} suite for image editing, \textit{DaVinci Resolve} and
+		\textit{Final Cut Pro X} for video editing.
 	\item[Languages]
 		Native Polish,
 		proficient English,
@@ -149,72 +156,73 @@ environment for video processing devices.
 \noindent
 \textsc{Silesian University of Technology} \\
 \textbf{Master of Engineering} -- \textit{Computer Science, System Software major.} \\
-Thesis topic: \textit{Data augmentation for super-resolution reconstruction using deep convolutional neural networks}. \\
-Graduated with distinction.
+Thesis: \textit{Data augmentation for super-resolution reconstruction using deep convolutional neural networks}. Graduated with distinction.
 
 \medskip
 \marginnote{\small \textit{2016--2020}}
 \noindent
 \textsc{Silesian University of Technology} \\
 \textbf{Bachelor of Engineering} -- \textit{Automatic Control and Robotics, Information Technologies major.} \\
-Thesis topic: \textit{Grains detection in thermal images with use of neural networks}. \\
-Graduated with distinction.
+Thesis: \textit{Grains detection in thermal images with use of neural networks}. Graduated with distinction.
 
 % Scientific publications
 \section*{Scientific publications}
-\hrule \medskip
+\hrule \medskip \vspace{3pt}
 \begin{itemize}
-	\item M. Ziaja et al., "Hyperspectral Pansharpening Enhanced With
-		Multi-Image Super-Resolution for PRISMA Data", IEEE Journal of Selected
-		Topics in Applied Earth Observations and Remote Sensing, Volume 18, 2025
-	\item M. Kawulok et al., Hyperspectral Image Super-Resolution: Task-Based
-		Evaluation, IEEE Journal of Selected Topics in Applied Earth
-		Observations and Remote Sensing, Volume 17, 2024
-	\item B. Grabowski et al., Squeezing adaptive deep learning methods with
-		knowledge distillation for on-board cloud detection, Engineering
-		Applications of Artificial Intelligence, Volume 132, 2024
-	\item P. Kowaleczko et al., A Real-World Benchmark for Sentinel-2
-		Multi-Image Super-Resolution. Sci Data 10, 644 (2023)
-	\item M. Ziaja et al Benchmarking Deep Learning for On-Board Space
-		Applications. Remote Sens. 2021, 13, 3981
+	\item M. Ziaja et al., ``VarS-Net: Realistic Variational Training Data
+		Simulation for Multi-Image Super-Resolution,'' IEEE/CVF CVPR
+		Workshops (NTIRE), 2026, pp. 2843--2852
+	\item M. Ziaja et al., ``Hyperspectral Pansharpening Enhanced With
+		Multi-Image Super-Resolution for PRISMA Data,'' IEEE JSTARS,
+		vol. 18, 2025
+	\item M. Kawulok et al., ``Hyperspectral Image Super-Resolution: Task-Based
+		Evaluation,'' IEEE JSTARS,
+		vol. 17, 2024
+	\item B. Grabowski et al., ``Squeezing Adaptive Deep Learning Methods With
+		Knowledge Distillation for On-Board Cloud Detection,'' Eng. Appl. Artif.
+		Intell., vol. 132, 2024
+	\item P. Kowaleczko et al., ``A Real-World Benchmark for Sentinel-2
+		Multi-Image Super-Resolution,'' Sci. Data, vol. 10, art. 644, 2023
+	\item M. Ziaja et al., ``Benchmarking Deep Learning for On-Board Space
+		Applications,'' Remote Sens., vol. 13, art. 3981, 2021
 	% \item Krauze, P. et al. (2023). Identification of Magnetorheological Damper
 	% 	Model for Off-Road Vehicle Suspension. In: Pawelczyk, M., Bismor, D.,
 	% 	Ogonowski, S., Kacprzyk, J. (eds) Advanced, Contemporary Control. PCC
 	% 	2023. Lecture Notes in Networks and Systems, vol 708. Springer, Cham
-	\item M. Ziaja et al., "Hyperspectral Image Pansharpening: The Prisma Case
-		Study," IGARSS 2023 - 2023 IEEE International Geoscience and Remote
-		Sensing Symposium, Pasadena, CA, USA, 2023, pp. 1633-1636
-	\item M. Kawulok et al., "Understanding the Value of Hyperspectral Image
-		Super-Resolution from Prisma Data," IGARSS 2023 - 2023 IEEE
-		International Geoscience and Remote Sensing Symposium, Pasadena, CA,
-		USA, 2023, pp. 1489-1492
-	\item B. Grabowski et al., "Are Cloud Detection U-Nets Robust Against
-		in-Orbit Image Acquisition Conditions?," IGARSS 2022 - 2022 IEEE
+	\item M. Ziaja et al., ``Hyperspectral Image Pansharpening: The Prisma Case
+		Study,'' IGARSS 2023~-- 2023 IEEE International Geoscience and Remote
+		Sensing Symposium, Pasadena, CA, USA, 2023, pp. 1633--1636
+	% \item M. Kawulok et al., ``Understanding the Value of Hyperspectral Image
+	% 	Super-Resolution from Prisma Data,'' IGARSS 2023 - 2023 IEEE
+	% 	International Geoscience and Remote Sensing Symposium, Pasadena, CA,
+	% 	USA, 2023, pp. 1489-1492
+	\item B. Grabowski et al., ``Are Cloud Detection U-Nets Robust Against
+		in-Orbit Image Acquisition Conditions?,'' IGARSS 2022~-- 2022 IEEE
 		International Geoscience and Remote Sensing Symposium, Kuala Lumpur,
-		Malaysia, 2022, pp. 239-242
-	\item B. Grabowski, M. Ziaja, M. Kawulok and J. Nalepa, "Towards Robust
-		Cloud Detection in Satellite Images Using U-Nets," 2021 IEEE
-		International Geoscience and Remote Sensing Symposium IGARSS, Brussels,
-		Belgium, 2021, pp. 4099-4102
+		Malaysia, 2022, pp. 239--242
+	% \item B. Grabowski, M. Ziaja, M. Kawulok and J. Nalepa, ``Towards Robust
+	% 	Cloud Detection in Satellite Images Using U-Nets,'' 2021 IEEE
+	% 	International Geoscience and Remote Sensing Symposium IGARSS, Brussels,
+	% 	Belgium, 2021, pp. 4099-4102
 \end{itemize}
 
 \section*{Certificates}
-\hrule \medskip
+\hrule \medskip \vspace{3pt}
 \begin{itemize}
 	\item October 2021 -- \textit{AWS Cloud Technical Essentials} authorized by Amazon Web
-	Services, offered through Coursera platform.
+	Services, offered through the Coursera platform.
 \end{itemize}
 
 \section*{Personal projects}
-\hrule \medskip
+\hrule \medskip \vspace{3pt}
 \begin{itemize}
 	\item \textit{IT Jobs Meta} -- Data pipeline and meta-analysis
-		dashboard for IT job postings from \textit{No Fluff Jobs} website.
-		Features data scraping, cleaning, analysis, and interactive dashboard.
+		dashboard for IT job postings from the \textit{No Fluff Jobs} website.
+		Features data scraping, cleaning, analysis, and an interactive dashboard.
 		Implemented in \textit{Python} and \textit{Pandas}, deployed with
 		\textit{Ansible} and \textit{Terraform} to \textit{AWS}.
 		%, available online at itjobsmeta.net.
-	\item Other small software on my \href{https://github.com/maciejzj}{GitHub}:
+	\item Other small projects on my \href{https://github.com/maciejzj}{GitHub}:
 		Linux dotfiles, mobile robot, shell-based blogging engine, high-altitude
 		balloon embedded software, and more.
 \end{itemize}
